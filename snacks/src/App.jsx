@@ -15,7 +15,7 @@ function App() {
         <ProductCard name="Boondi" price={50} discount={20} stock_qty={100} weight="1 kg" img_url="/snack3.jpg"  />
         <ProductCard name="Kara Sev" price={50} discount={25} stock_qty={100} weight="1 kg" img_url="/snack4.jpg" badge="BestSeller" />
         <ProductCard name="Murukku" price={50} discount={30} stock_qty={100} weight="1 kg" img_url="/snack5.jpg"  />
-        <ProductCard  price={50} discount={35} stock_qty={100} weight="1 kg" img_url="/snack6.jpg" badge="BestSeller" />
+        <ProductCard  price={50} discount={0} stock_qty={0} weight="1 kg" img_url="/snack6.jpg" badge="BestSeller" />
       </div>
     </div>
     <Layout />

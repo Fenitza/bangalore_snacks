@@ -8,15 +8,28 @@ export const ProductCard = ( { name= "Snack name", price, discount=0, weight, im
         return(
         <>
         <div className="productCard">
+            
             <img src={img_url} alt={name} />
-            <h3>
-                {name} {discount > 0 && <span className="discountBadge">{discount}% Off</span>}
-            </h3>
-            <p>Price: <PriceTag price = {price} discount={discount}/></p>
-            <p>Weight: {weight}</p>
-            <div className="badge">
-                <Badge badge={badge}/>
+            
+            <div className="nameDiv">
+                <div className="badge">
+                    <Badge badge={badge}/>
+                </div>
+                {name} 
+                {discount > 0 && 
+                <span className="discountBadge">{discount}% Off</span>}
             </div>
+                
+            <div className="priceWeight">
+                <PriceTag price = {price} discount={discount}/>
+                <div className="weight">
+                    {weight}
+                </div>
+            </div>
+            
+            
+            
+            
         </div>
         </>
 
