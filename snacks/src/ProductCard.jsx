@@ -2,12 +2,12 @@ import { PriceTag } from "./PriceTag";
 import { Badge } from "./Badge";
 
 
-export const ProductCard = ( { name= "Snack name", price, discount=0, weight, img_url, badge, stock_qty=100 }) =>{
+export const ProductCard = ( { name= "Snack name", price=50, discount=0, weight, img_url= "/snack6.jpg", badge, stock_qty=100, ...props }) =>{
 
     if (stock_qty > 0) {
         return(
         <>
-        <div className="productCard">
+        <div className="productCard" {...props}>
             
             <img src={img_url} alt={name} />
             
